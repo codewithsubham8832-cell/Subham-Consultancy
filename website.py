@@ -8,7 +8,6 @@ st.subheader("Real Estate")
 
 st.write("Welcome to Subham Consultancy.")
 st.write("Find the estimated value of your dream home.")
-st.image("house_banner.jpg.jpg", use_container_width=True)
 
 st.divider()
 
